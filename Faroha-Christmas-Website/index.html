@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#070d22">
+  <title>A Christmas World for Faroha</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="Faroha's Christmas world"></canvas>
+
+  <div id="start">
+    <button id="startBtn" type="button">Enter the Christmas World</button>
+  </div>
+
+  <div id="memory" class="layer" hidden>
+    <canvas id="memoryCanvas"></canvas>
+    <div id="photos"></div>
+    <div id="viewer" hidden></div>
+  </div>
+
+  <div id="letterLayer" class="layer" hidden>
+    <canvas id="letterCanvas"></canvas>
+    <article id="paper" hidden>
+      <div id="paperScroll">
+        <h1 data-type>A Little Christmas Letter for Someone Truly Special</h1>
+        <p data-type>To my dear Faroha,</p>
+        <p data-type>Merry Christmas! 🎄❤️</p>
+        <p data-type>I hope the coming year is full of success, laughter, and everything your heart wishes for.</p>
+        <p data-type>I also want you to know how incredibly proud I am of you. I've seen how much effort you've been putting into your studies lately, from your midterms to your practical exams and coursework. You've pushed yourself more than ever, and seeing how dedicated you've become genuinely makes me happy.</p>
+        <p data-type>And please, don't let today's exam bring you down. I know how hard you studied and how well you prepared. Sometimes things just don't go as expected, but one exam can never define your abilities or erase all the effort you've put in.</p>
+        <p data-type>Keep believing in yourself, leave today behind, and give the rest of your exams your best. You've come a long way, Faroha, and I'm truly proud of you. ❤️</p>
+        <p data-type>Wishing you a magical Christmas and a beautiful year ahead. Keep smiling and keep being amazing! ✨</p>
+      </div>
+    </article>
+  </div>
+
+  <canvas id="fx"></canvas>
+
+  <button id="backBtn" class="pill" type="button" hidden></button>
+
+  <div id="music" hidden>
+    <button id="playBtn" type="button" aria-label="Pause music"></button>
+    <button id="muteBtn" type="button" aria-label="Mute music"></button>
+  </div>
+
+  <audio id="bgm" src="music/christmas-music.mp3" loop preload="auto" playsinline></audio>
+
+  <script src="js/util.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/phrase.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/tree.js"></script>
+  <script src="js/interior.js"></script>
+  <script src="js/gift.js"></script>
+  <script src="js/memory.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
